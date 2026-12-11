@@ -1,0 +1,16 @@
+{
+  "name": "Carolyn's Kitchen",
+  "short_name": "Kitchen",
+  "description": "Carolyn's recipes, organized and easy to search.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff9f1",
+  "theme_color": "#b5472f",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
