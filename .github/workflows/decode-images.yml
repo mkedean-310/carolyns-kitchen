@@ -2,7 +2,7 @@ name: Decode staged images
 on:
   push:
     branches: [main]
-    paths: ['b64/**']
+    paths: ['b64/**', '.github/workflows/decode-images.yml']
   workflow_dispatch:
 permissions:
   contents: write
