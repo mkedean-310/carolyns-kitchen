@@ -1,0 +1,19 @@
+name: Remove staging files
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cleanup.yml']
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -r -q b64 .github pages-enable-log.txt README.md
+          git commit -q -m "Remove temporary staging files"
+          git push
+          git ls-files
