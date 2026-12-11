@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Carolyn's Kitchen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#b5472f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Carolyn's Kitchen">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="size-large">
+<header id="top">
+  <button id="backBtn" class="hbtn" aria-label="Go back" hidden>&#8592; Back</button>
+  <a id="homeLink" href="#/" class="brand">Carolyn's Kitchen</a>
+  <div class="sizer" role="group" aria-label="Text size">
+    <button id="sizeDown" class="hbtn sz" aria-label="Smaller text">A&#8722;</button>
+    <button id="sizeUp" class="hbtn sz" aria-label="Bigger text">A+</button>
+  </div>
+</header>
+<main id="app" tabindex="-1"><p class="loading">Loading recipes&hellip;</p></main>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
